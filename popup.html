@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Webpage Summarizer</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Webpage Summarizer</h1>
+    <p class="subtitle">AI-powered summary of any webpage</p>
+
+    <label for="summaryType">Choose summary type</label>
+    <select id="summaryType">
+      <option value="short">Short Summary</option>
+      <option value="detailed">Detailed Summary</option>
+      <option value="bullets">Bullet Points</option>
+      <option value="simple">Explain Like I'm 10</option>
+      <option value="study">Study Notes</option>
+    </select>
+
+    <button id="summarizeBtn">Summarize Page</button>
+
+    <div class="statusRow">
+        <div id="loader"></div>
+        <div id="status"></div>
+    </div>
+
+    <div class="summaryHeader">
+      <h2>Summary</h2>
+      <button id="copyBtn">Copy</button>
+    </div>
+
+    <div id="summaryBox">
+      Choose a mode and click summarize.
+    </div>
+
+    <div class="askSection">
+      <h2>Ask About This Page</h2>
+
+      <input 
+        type="text" 
+        id="questionInput" 
+        placeholder="Ask something about this webpage..."
+      >
+
+      <button id="askBtn">Ask Question</button>
+
+      <div id="answerBox">
+        Ask a question to get an AI answer based on this page.
+      </div>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
